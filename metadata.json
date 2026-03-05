@@ -1,0 +1,7 @@
+{
+  "name": "MinuteMaster AI",
+  "description": "Turn your audio meetings into accurate transcripts and professional meeting minutes instantly with AI-powered speaker identification and custom formatting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
